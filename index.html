@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ogunbowale Peace Adeolu | Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Teko:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        color: #222;
+        background-color: #f9fafc;
+      }
+
+      header {
+        background: #ffffff;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 8%;
+      }
+
+      .logo {
+        font-family: "Teko", sans-serif;
+        font-size: 1.8rem;
+        color: #0059b3;
+        letter-spacing: 1px;
+      }
+
+      nav a {
+        text-decoration: none;
+        margin-left: 20px;
+        color: #333;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #0059b3;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 100px 20px;
+        background: linear-gradient(to right, #eaf2ff, #ffffff);
+      }
+
+      .hero h1 {
+        font-family: "Teko", sans-serif;
+        font-size: 3rem;
+        color: #0059b3;
+      }
+
+      .hero h2 {
+        font-size: 1.4rem;
+        color: #333;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        max-width: 700px;
+        margin: auto;
+        color: #555;
+        line-height: 1.6;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 10px 25px;
+        border-radius: 6px;
+        text-decoration: none;
+        color: #fff;
+        background: #0059b3;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #0073e6;
+      }
+
+      section {
+        padding: 80px 10%;
+      }
+
+      h2.section-title {
+        font-family: "Teko", sans-serif;
+        font-size: 2rem;
+        color: #0059b3;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .about-content {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 40px;
+      }
+
+      .about-text {
+        flex: 1 1 400px;
+      }
+
+      .about-text p {
+        line-height: 1.8;
+        color: #555;
+      }
+
+      .about-img {
+        flex: 1 1 300px;
+        text-align: center;
+      }
+
+      .about-img img {
+        width: 250px;
+        border-radius: 50%;
+        border: 4px solid #0059b3;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 20px;
+        text-align: center;
+      }
+
+      .skill {
+        background: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        transition: 0.3s;
+      }
+
+      .skill:hover {
+        transform: translateY(-5px);
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+
+      .project-card {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        padding: 20px;
+        transition: 0.3s;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .project-card img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      .project-card h3 {
+        color: #0059b3;
+        margin-top: 15px;
+      }
+
+      .project-card a {
+        display: inline-block;
+        margin-top: 10px;
+        text-decoration: none;
+        color: #0073e6;
+        font-weight: 600;
+      }
+
+      .cv-section {
+        padding: 80px 10%;
+        background-color: #ffffff;
+        color: #222;
+      }
+
+      .cv-section h2 {
+        text-align: center;
+        font-family: "Teko", sans-serif;
+        font-size: 2.5rem;
+        color: #0b5999;
+        margin-bottom: 40px;
+      }
+
+      .cv-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 50px;
+        justify-content: center;
+      }
+
+      .cv-left,
+      .cv-right {
+        flex: 1 1 450px;
+        background: #f9f9f9;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .cv-left h3 {
+        font-family: "Teko", sans-serif;
+        color: #0b5999;
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+      }
+
+      .cv-left h4,
+      .cv-right h4 {
+        color: #0b5999;
+        margin-top: 25px;
+        margin-bottom: 10px;
+      }
+
+      .cv-section a {
+        color: #0b5999;
+        text-decoration: none;
+      }
+
+      .cv-section a:hover {
+        text-decoration: underline;
+      }
+
+      .download-btn {
+        display: inline-block;
+        margin-top: 25px;
+
+        color: white;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+        transition: 0.3s;
+        font-weight: 600;
+      }
+
+      .contact {
+        text-align: center;
+      }
+
+      .contact p {
+        font-size: 1.1rem;
+        color: #555;
+      }
+
+      .social-links a {
+        color: #0059b3;
+        margin: 0 10px;
+        font-size: 1.5rem;
+        transition: 0.3s;
+      }
+
+      .social-links a:hover {
+        color: #0073e6;
+      }
+
+      footer {
+        background: #fff;
+        text-align: center;
+        padding: 20px;
+        font-size: 0.9rem;
+        color: #666;
+        border-top: 1px solid #eee;
+      }
+
+      @media (max-width: 1024px) {
+        .nav-container {
+          padding: 15px 5%;
+        }
+
+        section {
+          padding: 60px 7%;
+        }
+
+        .hero {
+          padding: 80px 30px;
+        }
+
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+
+        .cv-container {
+          gap: 30px;
+        }
+
+        .cv-left,
+        .cv-right {
+          padding: 25px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        /* Navigation */
+        nav a {
+          margin-left: 12px;
+          font-size: 0.95rem;
+        }
+
+        .logo {
+          font-size: 1.5rem;
+        }
+
+        .hero {
+          padding: 70px 25px;
+        }
+
+        .hero h1 {
+          font-size: 2.3rem;
+        }
+
+        .hero h2 {
+          font-size: 1.2rem;
+        }
+
+        .hero p {
+          font-size: 0.95rem;
+        }
+
+        .btn {
+          padding: 9px 20px;
+        }
+
+        .about-content {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .about-text {
+          flex: 1 1 100%;
+        }
+
+        .about-img img {
+          width: 200px;
+        }
+
+        .skills-grid {
+          grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        }
+
+        .project-card {
+          padding: 15px;
+        }
+
+        .project-card h3 {
+          font-size: 1.1rem;
+        }
+
+        .cv-container {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .cv-left,
+        .cv-right {
+          width: 100%;
+          max-width: 550px;
+        }
+
+        .social-links a {
+          font-size: 1.3rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .nav-container {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        nav {
+          margin-top: 10px;
+        }
+
+        nav a {
+          display: inline-block;
+          margin: 8px;
+        }
+
+        .hero {
+          padding: 60px 20px;
+        }
+
+        .hero h1 {
+          font-size: 2rem;
+        }
+
+        .hero h2 {
+          font-size: 1.1rem;
+        }
+
+        .hero p {
+          font-size: 0.9rem;
+          line-height: 1.5;
+        }
+
+        section {
+          padding: 60px 7%;
+        }
+
+        h2.section-title {
+          font-size: 1.6rem;
+        }
+
+        .about-img img {
+          width: 180px;
+        }
+
+        .skills-grid {
+          grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+          gap: 15px;
+        }
+
+        .cv-left,
+        .cv-right {
+          padding: 20px;
+        }
+
+        .cv-left h3 {
+          font-size: 1.4rem;
+        }
+
+        .cv-section h2 {
+          font-size: 2rem;
+        }
+
+        .project-card p {
+          font-size: 0.9rem;
+        }
+
+        footer {
+          font-size: 0.8rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="nav-container">
+        <div class="logo">Sai.dev</div>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Ogunbowale Peace <br />Sai</h1>
+      <h2>Junior Frontend Web Developer</h2>
+      <p>
+        Passionate about crafting clean, responsive, and user-friendly web
+        interfaces. I enjoy turning design ideas into functional experiences
+        with precision and creativity.
+      </p>
+      <a href="Sai - CV.pdf" download="cv.pdf" class="btn">Download CV</a>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            Hello! I'm <strong>Sai</strong> — a dedicated Junior Frontend
+            Developer currently studying
+            <strong>B.Sc. Computer Science and Engineering</strong> at
+            <strong>Obafemi Awolowo University</strong>, where I’m about to
+            resume Part 4.
+          </p>
+          <p>
+            I focus on creating accessible, visually appealing web applications
+            that work seamlessly across all devices. My goal is to continue
+            learning and contributing to impactful digital projects that blend
+            design with functionality.
+          </p>
+        </div>
+        <div class="about-img">
+          <img src="IMG_2488000.JPG" alt="Sai's Photo" />
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Git & GitHub</div>
+        <div class="skill">Bootstrap</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="image.png" alt="PixelForge Project" />
+          <h3>PixelForge</h3>
+          <p>
+            A community-driven gaming platform built to connect players, share
+            news, and showcase fan creations. Designed with immersive UI and
+            responsive layouts.
+          </p>
+          <a href="https://sai-peace.github.io/Pixel-Forge/">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <img src="img.png" alt="AniVault Project" />
+          <h3>AniVault</h3>
+          <p>
+            An anime and manga-themed e-commerce website featuring merchandise,
+            collectibles, and games. Focused on clean layout and vibrant
+            presentation.
+          </p>
+          <a href="https://sai-peace.github.io/Ani-Vault/">View Project →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv" class="cv-section">
+      <h2>My CV</h2>
+      <div class="cv-container">
+        <div class="cv-left">
+          <h3>Ogunbowale Peace Adeolu (Sai)</h3>
+          <p><strong>Location:</strong> Ibadan, Oyo State, Nigeria</p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:peaceadeolu222@gmail.com"
+              >peaceadeolu222@gmail.com</a
+            >
+          </p>
+          <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/peace-adeolu-97583926a"
+              >linkedin.com/in/peace-adeolu-97583926a</a
+            >
+          </p>
+          <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/Sai-peace">github.com/Sai-peace</a>
+          </p>
+
+          <h4>Career Objective</h4>
+          <p>
+            To build efficient, user-friendly, and accessible web interfaces
+            that merge creativity with technology, while continually developing
+            my skills as a frontend developer.
+          </p>
+
+          <h4>Education</h4>
+          <p>
+            <strong>B.Sc. Computer Science and Engineering</strong><br />
+            Obafemi Awolowo University, Ile-Ife<br />
+            (Part 4 Student)
+          </p>
+
+          <h4>Technical Skills</h4>
+          <ul>
+            <li>HTML5, CSS3, JavaScript (ES6+)</li>
+            <li>Bootstrap Framework</li>
+            <li>Python (beginner-intermediate)</li>
+            <li>Responsive Web Design</li>
+            <li>Version Control (Git & GitHub)</li>
+          </ul>
+        </div>
+
+        <div class="cv-right">
+          <h4>Experience</h4>
+          <p>
+            <strong>Junior Frontend Developer (Freelance)</strong><br />
+            Designed and built modern, responsive interfaces for personal and
+            academic projects, improving usability and performance across
+            devices.
+          </p>
+
+          <h4>Projects</h4>
+          <ul>
+            <li>
+              <strong
+                ><a href="https://sai-peace.github.io/Ani-Vault/"
+                  >AniVault</a
+                ></strong
+              >
+              — Anime & Manga E-commerce website featuring clean product layouts
+              and category pages.
+            </li>
+            <li>
+              <strong
+                ><a href="https://sai-peace.github.io/Pixel-Forge/"
+                  >PixelForge</a
+                ></strong
+              >
+              — Gaming community website with fan art submissions and
+              interactive content.
+            </li>
+          </ul>
+
+          <h4>Certifications</h4>
+          <ul>
+            <li>Web Development Fundamentals – Forage -- Lloyds Banking Group</li>
+            <li>Introduction to Programming with Python</li>
+          </ul>
+          <h4>Key Strengths</h4>
+          <ul>
+            <li>Creative problem-solving</li>
+            <li>Strong attention to detail</li>
+            <li>Team collaboration and adaptability</li>
+            <li>Continuous learner with a growth mindset</li>
+          </ul>
+
+          <h4>Hobbies & Interests</h4>
+          <p>
+            Gaming, reading novels, web design, exploring new tech tools, and
+            creative writing.
+          </p>
+
+          <a href="Sai - CV.pdf" download="cv.pdf" class="download-btn"
+            >Download CV (PDF)</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact">
+        <p>
+          📍 Ibadan, Oyo State<br />
+          📧
+          <a href="mailto:peaceadeolu222@gmail.com">peaceadeolu222@gmail.com</a>
+        </p>
+        <div class="social-links">
+          <a href="https://github.com/Sai-peace"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="https://www.linkedin.com/in/peace-adeolu-97583926a"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Ogunbowale Peace Adeolu — Sai.dev | Built with 💻 & ❤️
+    </footer>
+  </body>
+</html>
